@@ -1,0 +1,7 @@
+{
+  "name": "AI.ZIN.STUDIO by NIZAROS.FR",
+  "description": "A futuristic AI agent specialized in transforming business ideas into smart digital solutions for the Moroccan and international market.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
